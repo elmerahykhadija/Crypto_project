@@ -1,0 +1,6 @@
+kafka-python-ng
+requests
+pyspark==3.5.3
+streamlit
+psycopg2-binary
+pandas
